@@ -1,3 +1,13 @@
+## Table of Contents
+
+1. [Overview](#overview)
+2. [Dataset](#dataset)
+3. [Tech Stack Used for This Project](#tech-stack-used-for-this-project)
+4. [Data Cleaning and Preparation](#data-cleaning-and-preparation)
+5. [Exploratory Data Analysis](#exploratory-data-analysis)
+6. [Findings from This Analysis](#findings-from-this-analysis)
+
+
 ## Overview
 
 Fisheries play an important role in global food systems, livelihoods, and the economy. Understanding how capture production is distributed across countries, species, and geographic regions can help identify major production contributors and changing patterns over time.
@@ -44,31 +54,31 @@ This analysis includes 10 visualisations to address the research questions:
 - Top 10 Countries by Capture Production
 
 
-![Top 10 Countries by Capture Production](images/Top10Countries.png)
+![Top 10 Countries by Capture Production](Images/Top10Countries.png)
 - Inland vs Oceanic Production Comparison
 
 
-![Inland vs Oceanic Production Comparison](images/InlandvsOceanic.png)
+![Inland vs Oceanic Production Comparison](Images/InlandvsOceanic.png)
 - Top 10 Species Groups by Capture Production
 
 
-![Top 10 Species Groups by Capture Production](images/Species.png)
+![Top 10 Species Groups by Capture Production](Images/Species.png)
 - Annual Global Capture Production (2000–2024)
 
 
-![Annual Global Capture ](images/AnnualGlobalCapture.png)
+![Annual Global Capture ](Images/AnnualGlobalCapture.png)
 - Year-on-Year Growth of Total Production (%)
 
 
-![Annual Global Capture ](images/YoY.png)
+![Annual Global Capture ](Images/YoY.png)
 - Cumulative Capture Production by Geographic Region
 
 
-![a](images/Geographic.png)
+![a](Images/Geographic.png)
 - Production by Species Usage Category
 
 
-![a](images/usage.png)
+![a](Images/usage.png)
 - Inland vs Oceanic Capture Production Trends
 
 
@@ -76,11 +86,11 @@ This analysis includes 10 visualisations to address the research questions:
 - Global Capture Production Concentration Over Time
 
 
-![a](images/Concentration.png)
+![a](Images/Concentration.png)
 - Top 10 Countries by Capture Production Decline (2000–2024)
 
 
-![a](images/Decline.png)
+![a](Images/Decline.png)
 
 ## Findings from This Analysis
 
